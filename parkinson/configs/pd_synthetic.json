@@ -1,0 +1,23 @@
+{
+  "data_dir": "../data/synthetic_pd",
+  "layers": [
+    {"file": "genotypes.csv",        "prefix": "gen",  "log_transform": false},
+    {"file": "metabolomics.csv",     "prefix": "met",  "log_transform": true},
+    {"file": "h3k27ac.csv",          "prefix": "ac",   "log_transform": true},
+    {"file": "snrna_pseudobulk.csv", "prefix": "rna",  "log_transform": true},
+    {"file": "proteomics.csv",       "prefix": "prot", "log_transform": true}
+  ],
+  "covariates": "covariates.csv",
+  "residualize_on": ["batch"],
+  "nuisance": ["age_death", "msex", "pmi", "rin"],
+  "cell_types": "cell_types.csv",
+  "prior": "prior_edges.csv",
+  "clinical": "clinical.csv",
+  "drug_signatures": "drug_signatures_synthetic.csv",
+  "truth": "planted_edges.csv",
+  "intervention": {"source": "met:NADH_NAD_ratio", "target": "rna:SNCA", "value": "low"},
+  "model": {"max_iter": 4000, "hidden": 16, "lam": 0.01, "l1": 0.005, "acyc_weight": 0.0,
+            "adv_weight": 1.0, "batch_size": 256, "seed": 0},
+  "fdr_alpha": 0.05,
+  "n_graphs": 50
+}
