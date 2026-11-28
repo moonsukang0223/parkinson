@@ -1,0 +1,86 @@
+rho 0.20 rep 0 SI    EGS     FDR 0.889 SHD  190 TPR 1.00 max|g_reg| 4.31e+03 nonfinite 0
+rho 0.20 rep 0 SI    Shannon FDR 0.857 SHD  155 TPR 0.88 max|g_reg| 9.21 nonfinite 0
+rho 0.20 rep 0 fixed EGS     FDR 0.579 SHD   42 TPR 0.38 max|g_reg| 3.53 nonfinite 0
+rho 0.20 rep 0 fixed Shannon FDR 0.575 SHD   42 TPR 0.40 max|g_reg| 9.21 nonfinite 0
+rho 0.20 rep 1 SI    EGS     FDR 0.916 SHD  190 TPR 1.00 max|g_reg| 3.28e+03 nonfinite 0
+rho 0.20 rep 1 SI    Shannon FDR 0.887 SHD  170 TPR 1.00 max|g_reg| 9.21 nonfinite 0
+rho 0.20 rep 1 fixed EGS     FDR 0.580 SHD   35 TPR 0.66 max|g_reg| 3.8 nonfinite 0
+rho 0.20 rep 1 fixed Shannon FDR 0.585 SHD   35 TPR 0.69 max|g_reg| 9.21 nonfinite 0
+rho 0.20 rep 2 SI    EGS     FDR 0.903 SHD  190 TPR 1.00 max|g_reg| 4.14e+03 nonfinite 0
+rho 0.20 rep 2 SI    Shannon FDR 0.862 SHD  150 TPR 0.97 max|g_reg| 9.21 nonfinite 0
+rho 0.20 rep 2 fixed EGS     FDR 0.585 SHD   39 TPR 0.46 max|g_reg| 3.69 nonfinite 0
+rho 0.20 rep 2 fixed Shannon FDR 0.585 SHD   39 TPR 0.46 max|g_reg| 9.21 nonfinite 0
+rho 0.35 rep 0 SI    EGS     FDR 0.889 SHD  190 TPR 1.00 max|g_reg| 5.46e+03 nonfinite 0
+rho 0.35 rep 0 SI    Shannon FDR 0.864 SHD  168 TPR 0.93 max|g_reg| 9.21 nonfinite 0
+rho 0.35 rep 0 fixed EGS     FDR 0.689 SHD   50 TPR 0.33 max|g_reg| 3.18 nonfinite 0
+rho 0.35 rep 0 fixed Shannon FDR 0.689 SHD   49 TPR 0.33 max|g_reg| 9.21 nonfinite 0
+rho 0.35 rep 1 SI    EGS     FDR 0.916 SHD  190 TPR 1.00 max|g_reg| 4.17e+03 nonfinite 0
+rho 0.35 rep 1 SI    Shannon FDR 0.893 SHD  172 TPR 1.00 max|g_reg| 9.21 nonfinite 0
+rho 0.35 rep 1 fixed EGS     FDR 0.625 SHD   40 TPR 0.66 max|g_reg| 3.75 nonfinite 0
+rho 0.35 rep 1 fixed Shannon FDR 0.632 SHD   40 TPR 0.66 max|g_reg| 9.21 nonfinite 0
+rho 0.35 rep 2 SI    EGS     FDR 0.903 SHD  190 TPR 1.00 max|g_reg| 5.29e+03 nonfinite 0
+rho 0.35 rep 2 SI    Shannon FDR 0.872 SHD  161 TPR 0.97 max|g_reg| 9.21 nonfinite 0
+rho 0.35 rep 2 fixed EGS     FDR 0.698 SHD   46 TPR 0.35 max|g_reg| 3.28 nonfinite 0
+rho 0.35 rep 2 fixed Shannon FDR 0.674 SHD   44 TPR 0.38 max|g_reg| 9.21 nonfinite 0
+rho 0.50 rep 0 SI    EGS     FDR 0.889 SHD  190 TPR 1.00 max|g_reg| 6.63e+03 nonfinite 0
+rho 0.50 rep 0 SI    Shannon FDR 0.871 SHD  171 TPR 0.90 max|g_reg| 9.21 nonfinite 0
+rho 0.50 rep 0 fixed EGS     FDR 0.732 SHD   59 TPR 0.36 max|g_reg| 3.72 nonfinite 0
+rho 0.50 rep 0 fixed Shannon FDR 0.754 SHD   59 TPR 0.33 max|g_reg| 9.21 nonfinite 0
+rho 0.50 rep 1 SI    EGS     FDR 0.916 SHD  190 TPR 1.00 max|g_reg| 5.08e+03 nonfinite 0
+rho 0.50 rep 1 SI    Shannon FDR 0.893 SHD  169 TPR 1.00 max|g_reg| 9.21 nonfinite 0
+rho 0.50 rep 1 fixed EGS     FDR 0.688 SHD   47 TPR 0.62 max|g_reg| 3.63 nonfinite 0
+rho 0.50 rep 1 fixed Shannon FDR 0.716 SHD   50 TPR 0.59 max|g_reg| 9.21 nonfinite 0
+rho 0.50 rep 2 SI    EGS     FDR 0.903 SHD  190 TPR 1.00 max|g_reg| 6.34e+03 nonfinite 0
+rho 0.50 rep 2 SI    Shannon FDR 0.872 SHD  166 TPR 1.00 max|g_reg| 9.21 nonfinite 0
+rho 0.50 rep 2 fixed EGS     FDR 0.780 SHD   51 TPR 0.30 max|g_reg| 4.15 nonfinite 0
+rho 0.50 rep 2 fixed Shannon FDR 0.729 SHD   50 TPR 0.35 max|g_reg| 9.21 nonfinite 0
+rho 0.65 rep 0 SI    EGS     FDR 0.889 SHD  190 TPR 1.00 max|g_reg| 7.81e+03 nonfinite 0
+rho 0.65 rep 0 SI    Shannon FDR 0.878 SHD  176 TPR 0.88 max|g_reg| 9.21 nonfinite 0
+rho 0.65 rep 0 fixed EGS     FDR 0.712 SHD   61 TPR 0.45 max|g_reg| 5.12 nonfinite 0
+rho 0.65 rep 0 fixed Shannon FDR 0.731 SHD   65 TPR 0.43 max|g_reg| 9.21 nonfinite 0
+rho 0.65 rep 1 SI    EGS     FDR 0.916 SHD  190 TPR 1.00 max|g_reg| 6.66e+03 nonfinite 0
+rho 0.65 rep 1 SI    Shannon FDR 0.899 SHD  174 TPR 0.94 max|g_reg| 9.21 nonfinite 0
+rho 0.65 rep 1 fixed EGS     FDR 0.746 SHD   54 TPR 0.56 max|g_reg| 3.55 nonfinite 0
+rho 0.65 rep 1 fixed Shannon FDR 0.775 SHD   56 TPR 0.50 max|g_reg| 9.21 nonfinite 0
+rho 0.65 rep 2 SI    EGS     FDR 0.905 SHD  190 TPR 0.97 max|g_reg| 7.22e+03 nonfinite 0
+rho 0.65 rep 2 SI    Shannon FDR 0.873 SHD  171 TPR 1.00 max|g_reg| 9.21 nonfinite 0
+rho 0.65 rep 2 fixed EGS     FDR 0.769 SHD   56 TPR 0.32 max|g_reg| 4.46 nonfinite 0
+rho 0.65 rep 2 fixed Shannon FDR 0.764 SHD   57 TPR 0.35 max|g_reg| 9.21 nonfinite 0
+rho 0.80 rep 0 SI    EGS     FDR 0.889 SHD  190 TPR 1.00 max|g_reg| 9.03e+03 nonfinite 0
+rho 0.80 rep 0 SI    Shannon FDR 0.889 SHD  177 TPR 0.79 max|g_reg| 9.21 nonfinite 0
+rho 0.80 rep 0 fixed EGS     FDR 0.757 SHD   70 TPR 0.43 max|g_reg| 4.69 nonfinite 0
+rho 0.80 rep 0 fixed Shannon FDR 0.773 SHD   72 TPR 0.40 max|g_reg| 9.21 nonfinite 0
+rho 0.80 rep 1 SI    EGS     FDR 0.916 SHD  190 TPR 1.00 max|g_reg| 7.76e+03 nonfinite 0
+rho 0.80 rep 1 SI    Shannon FDR 0.900 SHD  170 TPR 0.91 max|g_reg| 9.21 nonfinite 0
+rho 0.80 rep 1 fixed EGS     FDR 0.795 SHD   66 TPR 0.50 max|g_reg| 3.79 nonfinite 0
+rho 0.80 rep 1 fixed Shannon FDR 0.800 SHD   65 TPR 0.50 max|g_reg| 9.21 nonfinite 0
+rho 0.80 rep 2 SI    EGS     FDR 0.904 SHD  189 TPR 0.97 max|g_reg| 8.15e+03 nonfinite 0
+rho 0.80 rep 2 SI    Shannon FDR 0.875 SHD  169 TPR 1.00 max|g_reg| 9.21 nonfinite 0
+rho 0.80 rep 2 fixed EGS     FDR 0.815 SHD   59 TPR 0.27 max|g_reg| 4.9 nonfinite 0
+rho 0.80 rep 2 fixed Shannon FDR 0.843 SHD   59 TPR 0.22 max|g_reg| 9.21 nonfinite 0
+                            fdr             shd  ... max_abs_grad_reg nonfinite_steps     
+                           mean    std     mean  ...              std            mean  std
+setting regularizer rho                          ...                                      
+SI      EGS         0.20  0.903  0.013  190.000  ...          552.911             0.0  0.0
+                    0.35  0.903  0.013  190.000  ...          700.632             0.0  0.0
+                    0.50  0.903  0.013  190.000  ...          821.856             0.0  0.0
+                    0.65  0.903  0.013  190.000  ...          579.294             0.0  0.0
+                    0.80  0.903  0.013  189.667  ...          651.798             0.0  0.0
+        Shannon     0.20  0.869  0.016  158.333  ...            0.000             0.0  0.0
+                    0.35  0.877  0.015  167.000  ...            0.000             0.0  0.0
+                    0.50  0.879  0.012  168.667  ...            0.000             0.0  0.0
+                    0.65  0.884  0.014  173.667  ...            0.000             0.0  0.0
+                    0.80  0.888  0.012  172.000  ...            0.000             0.0  0.0
+fixed   EGS         0.20  0.581  0.003   38.667  ...            0.140             0.0  0.0
+                    0.35  0.671  0.040   45.333  ...            0.307             0.0  0.0
+                    0.50  0.733  0.046   52.333  ...            0.277             0.0  0.0
+                    0.65  0.743  0.029   57.000  ...            0.789             0.0  0.0
+                    0.80  0.789  0.029   65.000  ...            0.585             0.0  0.0
+        Shannon     0.20  0.582  0.006   38.667  ...            0.000             0.0  0.0
+                    0.35  0.665  0.030   44.333  ...            0.000             0.0  0.0
+                    0.50  0.733  0.019   53.000  ...            0.000             0.0  0.0
+                    0.65  0.757  0.023   59.333  ...            0.000             0.0  0.0
+                    0.80  0.805  0.035   65.333  ...            0.000             0.0  0.0
+
+[20 rows x 10 columns]
+saved results/figure2_ablation.png

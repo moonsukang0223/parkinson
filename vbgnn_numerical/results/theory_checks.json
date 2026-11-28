@@ -1,0 +1,160 @@
+{
+  "checks": [
+    {
+      "check": "gradient == finite difference",
+      "pass": true,
+      "rel_err": 4.387238943981014e-10
+    },
+    {
+      "check": "Hessian == finite difference",
+      "pass": true,
+      "rel_err": 1.0754294010888683e-10,
+      "symmetric": true
+    },
+    {
+      "check": "Prop.1 |grad L_struct| <= M_struct (d=100, incl. corners)",
+      "pass": true,
+      "max_abs_grad": 56457.06336088412,
+      "M_struct": 498163.4446506408,
+      "ratio": 0.11333040183323194
+    },
+    {
+      "check": "Prop.1 Shannon gradient diverges at pi->0+ (as lam*ln(1/pi))",
+      "pass": true,
+      "grad_at_1e2": 3.2165838950942125,
+      "grad_at_1e12": 19.341714781149282,
+      "grad_at_1e100": 161.18095650958318
+    },
+    {
+      "check": "Prop.1 EGS gradient stays finite at pi->0+",
+      "pass": true,
+      "grad_at_1e2": 0.01380587098438668,
+      "grad_at_1e12": 4.265545792228967e-12
+    },
+    {
+      "check": "Thm.1(i) ||H||_2 <= 12 lam beta lmax d^2",
+      "pass": true,
+      "max_norm": 725.2176481896215,
+      "bound": 1565.7495546754326,
+      "ratio": 0.4631760207269887
+    },
+    {
+      "check": "Alg.1 trace bound >= lambda_max bound",
+      "pass": true,
+      "trace_bound": 7036.772367324
+    },
+    {
+      "check": "Thm.1(ii) H(0)=2 lam beta (I kron Sigma), kappa(H0)=kappa(Sigma)",
+      "pass": true,
+      "kappa_H0": 3.584591471326548,
+      "kappa_Sigma": 3.5845914713265445
+    },
+    {
+      "check": "Thm.1(ii) PD and kappa bound for ||Pi||_F^2 < 1/(6 kappa)",
+      "pass": true,
+      "n": 200,
+      "rho_pd": 0.046495303021236216,
+      "max_kappa_over_bound": 0.9907609725707823
+    },
+    {
+      "check": "Thm.1(iii) Shannon curvature unbounded",
+      "pass": true,
+      "curv_1e2": 101.010101010101,
+      "curv_1e10": 10000000001.0
+    },
+    {
+      "check": "Thm.2 D(P Pi P^T) = D(Pi)",
+      "pass": true,
+      "max_err": 5.684341886080802e-14
+    },
+    {
+      "check": "Thm.2 L_struct(P Pi P^T; P Sigma P^T) = L_struct",
+      "pass": true,
+      "max_err": 1.4551915228366852e-11
+    },
+    {
+      "check": "Gumbel: P(Z_hat>1/2) = pi",
+      "pass": true,
+      "max_abs_dev": 0.0002999999999999999
+    },
+    {
+      "check": "Gumbel: |dZ/dpi| <= (4/tau) e^{|L|/tau}",
+      "pass": true,
+      "max_ratio": 0.24999765104176067
+    },
+    {
+      "check": "Posterior FDR: E[FDP|X] <= alpha (independent edges)",
+      "pass": true,
+      "k_selected": 28,
+      "rule_value": 0.09681424014807309,
+      "simulated_mean_FDP": 0.09733035714285714,
+      "alpha": 0.1
+    },
+    {
+      "check": "Posterior FDR: E[FDP|X] <= alpha (dependent edges)",
+      "pass": true,
+      "k_selected": 28,
+      "rule_value": 0.09681424014807309,
+      "simulated_mean_FDP": 0.0995625,
+      "alpha": 0.1
+    }
+  ],
+  "landscape": [
+    {
+      "c": 0.001,
+      "D": 0.9901,
+      "L_struct": 0.009801989999999998,
+      "mean_grad": 0.0019604000000000006,
+      "effect": "shrinks edges (penalty)"
+    },
+    {
+      "c": 0.005,
+      "D": 0.7525,
+      "L_struct": 0.18624375,
+      "mean_grad": 0.005049999999999999,
+      "effect": "shrinks edges (penalty)"
+    },
+    {
+      "c": 0.01,
+      "D": 0.009999999999999787,
+      "L_struct": 0.009899999999999791,
+      "mean_grad": -0.01960000000000001,
+      "effect": "GROWS edges"
+    },
+    {
+      "c": 0.02,
+      "D": -2.960000000000001,
+      "L_struct": -11.721600000000006,
+      "mean_grad": -0.27680000000000016,
+      "effect": "GROWS edges"
+    },
+    {
+      "c": 0.05,
+      "D": -23.750000000000007,
+      "L_struct": -587.8125000000003,
+      "mean_grad": -4.850000000000001,
+      "effect": "GROWS edges"
+    },
+    {
+      "c": 0.1,
+      "D": -98.00000000000003,
+      "L_struct": -9702.000000000005,
+      "mean_grad": -39.40000000000003,
+      "effect": "GROWS edges"
+    },
+    {
+      "c": 0.5,
+      "D": -2474.0,
+      "L_struct": -6123150.0,
+      "mean_grad": -4949.0,
+      "effect": "GROWS edges"
+    },
+    {
+      "c": 0.9,
+      "D": -8018.000000000003,
+      "L_struct": -64296342.000000045,
+      "mean_grad": -28866.600000000006,
+      "effect": "GROWS edges"
+    }
+  ]
+}

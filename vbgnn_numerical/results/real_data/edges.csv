@@ -1,0 +1,3 @@
+source,target,posterior_prob,weight
+epi:H3K27ac_SNCA,metab:NAD_ratio,0.9999,-0.47844242960468497
+epi:H3K27ac_SNCA,rna:SNCA,0.9995319518521849,0.806129675993619
