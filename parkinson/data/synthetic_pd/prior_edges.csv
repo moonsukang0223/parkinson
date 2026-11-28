@@ -1,9 +1,0 @@
-source,target
-gen:risk_variant,rna:NDUFS2
-rna:NDUFS2,met:NADH_NAD_ratio
-met:NADH_NAD_ratio,met:lactate
-met:alpha_KG,met:citrate
-rna:KDM5A,rna:HDAC2
-rna:SNCA,prot:SNCA
-rna:LRRK2,rna:PARK7
-met:succinate,met:citrate
